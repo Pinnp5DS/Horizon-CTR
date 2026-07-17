@@ -1,0 +1,19 @@
+BasicInfo:
+  Title: "SwitchMain"
+  CompanyCode: "01"
+  ProductCode: "CTR-P-SWIM"
+  ContentType: Application
+
+TitleInfo:
+  UniqueId: 0x12345
+  Category: Application
+
+AccessControlInfo:
+  CoreVersion: 2
+  Priority: 16
+  ResourceLimitCategory: Application
+
+SystemControlInfo:
+  StackSize: 0x40000
+  RemasterVersion: 0
+  JumpId: 0
