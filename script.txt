@@ -1,0 +1,3 @@
+les nom des apps sur l'écran du haut doivent être en bleu & être toujour en haut des apps séléctionner comme une vrai switch améliore la configuration de l'utilisateur et créé un setup qui créé un config.json si vide = open le setup si non vide open le menu principale de plus je veux que la configuration ces
+Nom d'utilisateur, il faut obligatoirement accepter les truc de confidentialité et autre il faut montré toute les fonctionnalités non disponible sur 3ds
+Bleutooh = non disponible recréé un vrai navigateur internet stp

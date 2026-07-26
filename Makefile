@@ -2,7 +2,7 @@
 # Makefile devkitPro - Compilation C + Conversion PNG -> T3X + 3DSX uniquement
 #------------------------------------------------------------------------------
 
-TARGET      := SwitchMain
+TARGET      := HorizonCTR
 BUILD       := build
 SOURCE      := src
 ROMFS       := romfs
@@ -17,8 +17,8 @@ _3DSXTOOL   := $(DEVKITPRO)/tools/bin/3dsxtool
 TEX3DS      := $(DEVKITPRO)/tools/bin/tex3ds
 SMDHTOOL    := $(DEVKITPRO)/tools/bin/smdhtool
 
-APP_TITLE       := SwitchMain
-APP_DESCRIPTION := Nintendo Switch Launcher for 3DS
+APP_TITLE       := HorizonCTR
+APP_DESCRIPTION := Nintendo Switch 2 Launcher for 3DS
 APP_AUTHOR      := Pinnp5
 
 ICON        := $(ASSETS)/icon.png
